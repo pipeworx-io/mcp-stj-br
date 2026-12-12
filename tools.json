@@ -1,0 +1,34 @@
+[
+  {
+    "name": "stj_datasets",
+    "description": "List STJ (Brazilian superior court of justice) open datasets whose id contains the given text, such as judgment summaries (espelhos de acordaos) and case stock. Source: Superior Tribunal de Justica.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Part of the dataset id, e.g. \"acordaos\", \"acervo\", \"diarias\"."
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "stj_dataset",
+    "description": "Describe one STJ open dataset by id: description, update date, license and files with format, size and date. Source: Superior Tribunal de Justica.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Dataset id from stj_datasets, e.g. \"acervo-em-tramitacao\"."
+        }
+      },
+      "required": [
+        "id"
+      ]
+    }
+  }
+]

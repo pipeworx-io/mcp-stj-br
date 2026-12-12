@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-stj-br",
+  "version": "0.1.0",
+  "description": "Superior Tribunal de Justica pack. Open data catalogue of the Superior Tribunal de Justica (STJ), Brazil: judgment summaries, case stock and administrative data.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-stj-br": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "stj-br"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-stj-br.git"
+  },
+  "mcpName": "io.github.pipeworx-io/stj-br",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "stj-br",
+    "gatewaySlug": "stj-br",
+    "sourceHash": "v1-b79ad70019f7e604b2621f984e188d3b6a74aedf78b5130c6848618fd34c545a",
+    "sourceCommit": "36b53cdffbece7d8a77ea385fbd0b0c2aa8f0610"
+  }
+}
